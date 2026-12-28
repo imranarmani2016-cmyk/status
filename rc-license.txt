@@ -2,4 +2,3 @@
 # Add one cancelled license key per line below this block.
 # Lines starting with # are ignored. Example:
 # ABCD-EFGH-JKMN-PQRS-TVWX-YZ01-2345-6789
-0EP2YF3B-XYT179JX-HD3A84B1-2F0V7P6A
