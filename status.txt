@@ -1,0 +1,2 @@
+# status list - one entry per line below
+# lines starting with # are ignored

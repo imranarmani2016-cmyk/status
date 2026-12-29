@@ -1,4 +1,0 @@
-# rc-license revoked keys
-# Add one cancelled license key per line below this block.
-# Lines starting with # are ignored. Example:
-# ABCD-EFGH-JKMN-PQRS-TVWX-YZ01-2345-6789
